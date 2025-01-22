@@ -16,3 +16,6 @@ A: You need to backup your entire LND node folder. Therefore, we recommend that 
 A: If you want to interact with multiple wallets, please change your node folder on the homepage. It's important to clarify that when running multiple nodes, you must pay attention to port occupation issues. It is not recommended to run multiple nodes simultaneously.
 
 *Warning: Running multiple nodes at the same time may cause port conflicts and other technical issues.*
+
+## MacOS error: "Lnd Config Error"
+Choose your Lnd Directory again
