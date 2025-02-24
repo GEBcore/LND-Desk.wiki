@@ -8,7 +8,7 @@ A: For each LND transaction, a new address will be generated, which will cause y
 
 A: You need to backup your entire LND node folder. Therefore, we recommend that you do not delete your node folder. In the future, we will provide a one-click backup service.
 
-*Important: Always maintain a secure backup of your node folder to prevent data loss.*
+***Important: Always maintain a secure backup of your node folder to prevent data loss.***
 
 
 ## LND Desk's Wallet
@@ -27,7 +27,7 @@ A: You can pause and completely exit the LND Desk software, then reopen and run 
 
 A: If you want to interact with multiple wallets, please change your node folder on the homepage. It's important to clarify that when running multiple nodes, you must pay attention to port occupation issues. It is not recommended to run multiple nodes simultaneously.
 
-*Warning: Running multiple nodes at the same time may cause port conflicts and other technical issues.*
+***Warning: Running multiple nodes at the same time may cause port conflicts and other technical issues.***
 
 ## MacOS error: "Lnd Config Error"
 Choose your Lnd Directory again
